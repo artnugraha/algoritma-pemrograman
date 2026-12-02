@@ -371,3 +371,5 @@ analisis kembali
 ```
 
 Tujuan akhirnya adalah menghasilkan program yang merepresentasikan algoritma dan model dengan benar serta memberikan hasil yang dapat dipertanggungjawabkan secara komputasional dan fisis. Jadi, sekali lagi, mahasiswa tidak sekadar membuat program yang dapat dijalankan.
+
+Aduh males ngupdate nih...
